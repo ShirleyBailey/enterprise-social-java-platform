@@ -11,4 +11,4 @@ may need to add the redirect URL to your application (at developer.uber.com) for
 
 Running the sample will store user credentials in your home directory under `.uber_credentials` for future executions.
 
-For full documentation, visit the Uber [Developer Site](https://developer.uber.com/v1/endpoints/).
+For full documentation, visit the Uber [Developer Site](https://developer.uber.com).

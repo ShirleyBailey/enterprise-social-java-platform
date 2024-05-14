@@ -29,6 +29,7 @@ import com.google.api.client.util.store.FileDataStoreFactory;
 import com.uber.sdk.core.auth.OAuth2Credentials;
 import com.uber.sdk.core.client.CredentialsSession;
 import com.uber.sdk.core.client.SessionConfiguration;
+import com.uber.sdk.core.client.SessionConfiguration.Environment;
 import com.uber.sdk.rides.client.services.RidesService;
 import com.uber.sdk.rides.client.UberRidesApi;
 import com.uber.sdk.rides.client.error.ApiError;
@@ -160,6 +161,7 @@ public final class GetUserProfile {
         String redirectUri = localServerReceiver.getRedirectUri();
 
         return new SessionConfiguration.Builder()
+        		.setEnvironment(Environment.SANDBOX)
                 .setClientId(clientId)
                 .setClientSecret(clientSecret)
                 .setRedirectUri(redirectUri)
