@@ -50,7 +50,7 @@ import java.util.Properties;
 import retrofit2.Response;
 
 /**
- * Demonstrates how to authenticate the user and load their profile via the command line.
+ * Demonstrates how to get available products via the command line.
  */
 public final class GetAvailableProducts {
 
